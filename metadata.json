@@ -1,0 +1,6 @@
+{
+  "name": "RxLogix Drug Safety Platform",
+  "description": "Multi-page, responsive website for RxLogix drug safety technology (Phase 1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
